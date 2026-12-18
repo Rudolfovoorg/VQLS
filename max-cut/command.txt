@@ -1,0 +1,7 @@
+python -u vqls_cmaes_hadamard.py \
+    --data benchmark_data/maxcut_M2_documented_vqls.npz \
+    --sigma 0.4 \
+    --population 4 \
+    --maxiter 300 \
+    --shots 1000 \
+    --seed 11 \
